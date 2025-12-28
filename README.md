@@ -3,6 +3,7 @@
 [![prerelease](https://img.shields.io/github/v/release/JetBrains/compose-multiplatform?include_prereleases&sort=semver&filter=*-*&display_name=release&label=prerelease&color=blue)](https://github.com/JetBrains/compose-multiplatform/releases)
 [![dev](https://img.shields.io/github/v/tag/JetBrains/compose-multiplatform?include_prereleases&sort=semver&filter=v*%2Bdev*&label=dev&color=orange)](https://github.com/JetBrains/compose-multiplatform/tags)
 
+
 <a href="https://jb.gg/cmp">
     <picture>
         <source srcset="artwork/compose-logo-name-white.svg"  width="400" media="(prefers-color-scheme: dark)">
@@ -23,6 +24,13 @@ You can choose the platforms across which to share your UI code using Compose Mu
 For example, you can share UIs between iOS and Android or Windows and MacOS.
 
 ![Shared UIs of the iOS, Android, desktop, and web apps](artwork/readme/apps.png)
+
+## Requirements
+
+* Desktop target: JDK 11+
+* Packaging native distributions (jpackage): JDK 17+
+
+See [Compatibility and versioning](https://jb.gg/cmp-versioning) for details.
 
 ## iOS
 
